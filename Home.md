@@ -1,5 +1,5 @@
 Ressource en français :
-- https://landing.soat.fr/hubfs/Ressources%20Site%20Internet/Livres%20Blancs/SOAT_LB-DDD-APR2021-WEB.pdf : [résumé](/livre_blanc)    
+- https://landing.soat.fr/hubfs/Ressources%20Site%20Internet/Livres%20Blancs/SOAT_LB-DDD-APR2021-WEB.pdf : [résumé](DDD-documentation/wiki/Résumé-du-livre-blanc-du-DDD)    
 - http://seedstack.org/pdf/DDDViteFait.pdf     
 
 Ressource en français :
