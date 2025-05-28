@@ -1,4 +1,4 @@
-
+# Bonnes pratiques de développement
 
 ## Ressources sur le DDD :
 En français :
@@ -14,5 +14,6 @@ Quelques vidéos en français :
 - [Une autre vidéo de 40 minutes plus récente](https://www.youtube.com/watch?v=chOTMfhiNgs)
 
 ## Ressources sur le clean code
-Les [objets Calisthenics](https://williamdurand.fr/2013/06/03/object-calisthenics/)
- avec leur ordre préférentielle d'application : 3 - 4 - 6 - 9 - 5 - 2 - 1 - 7 - 8
+Les [objets Calisthenics](https://williamdurand.fr/2013/06/03/object-calisthenics/) avec leur ordre préférentielle d'application : 3 - 4 - 6 - 9 - 5 - 2 - 1 - 7 - 8      
+[Résumé du livre clean code de R.C Martin, aka oncle Bob, le pape du clean code ^^](https://damien.pobel.fr/post/clean-code/)
+
