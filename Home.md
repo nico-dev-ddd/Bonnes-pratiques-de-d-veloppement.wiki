@@ -1,10 +1,18 @@
-Ressource en français :
+
+
+## Ressources sur le DDD :
+En français :
 - [Livre blanc du DDD](https://landing.soat.fr/hubfs/Ressources%20Site%20Internet/Livres%20Blancs/SOAT_LB-DDD-APR2021-WEB.pdf) : [résumé](/apprentice-nico-dev/DDD-documentation/wiki/Résumé-du-livre-blanc-du-DDD)    
 - [Un résumé de Domain Driven Design d’Eric Evans](http://seedstack.org/pdf/DDDViteFait.pdf)     
 
-Ressource en anglais:
-- [Résumé de 70 pages du blue book](https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf)
+En anglais:
+- [Résumé de 70 pages du blue book](https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf) (avoir si il fait pas doublon avec le résumé en français au-dessus)
+- [DDD distilled](https://dl.ebooksworld.ir/motoman/AW.Domain-Driven.Design.Distilled.www.EBooksWorld.ir.pdf)
 
 Quelques vidéos en français :      
 - [Une présentation de Cyrille Martraire de 40 minutes](https://www.youtube.com/watch?v=h3DLKrvp5V8Une) 
 - [Une autre vidéo de 40 minutes plus récente](https://www.youtube.com/watch?v=chOTMfhiNgs)
+
+## Ressources sur le clean code
+Les [objets Calisthenics](https://williamdurand.fr/2013/06/03/object-calisthenics/)
+ avec leur ordre préférentielle d'application : 3 - 4 - 6 - 9 - 5 - 2 - 1 - 7 - 8
