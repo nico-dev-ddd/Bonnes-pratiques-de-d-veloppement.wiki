@@ -17,5 +17,5 @@ Quelques vidéos en français :
 - Les [objets Calisthenics](https://williamdurand.fr/2013/06/03/object-calisthenics/) avec leur ordre préférentielle d'application : 3 - 4 - 6 - 9 - 5 - 2 - 1 - 7 - 8      
 - [Résumé du livre clean code de R.C Martin, aka oncle Bob, le pape du clean code ^^](https://damien.pobel.fr/post/clean-code/)
 - [The essence of "Clean Code"](http://www.inf.fu-berlin.de/inst/ag-se/teaching/K-CCD-2014/Clean-Code-summary.pdf) [PDF] - a different summary
-- [How to write clean code? Lessons learnt from “The Clean Code”](https://medium.com/mindorks/how-to-write-clean-code-lessons-learnt-from-the-clean-code-robert-c-martin-9ffc7aef870c) [article]
-- [A summary of the fundamental principles of writing great code](https://blog.gojekengineering.com/the-basics-of-writing-clean-code-39ed770b626d) [article]
+- [How to write clean code? Lessons learnt from “The Clean Code”](https://medium.com/mindorks/how-to-write-clean-code-lessons-learnt-from-the-clean-code-robert-c-martin-9ffc7aef870c) 
+- [Guide on writing clean code](https://medium.com/trendyol-tech/guide-on-writing-clean-code-496bb1100cde) 
