@@ -1,11 +1,11 @@
 # Bonnes pratiques de développement
 
 ## Ressources sur le DDD :
-En français :
+### En français :
 - [Livre blanc du DDD](https://landing.soat.fr/hubfs/Ressources%20Site%20Internet/Livres%20Blancs/SOAT_LB-DDD-APR2021-WEB.pdf) : [résumé](/apprentice-nico-dev/DDD-documentation/wiki/Résumé-du-livre-blanc-du-DDD)    
 - [Un résumé de Domain Driven Design d’Eric Evans](http://seedstack.org/pdf/DDDViteFait.pdf)     
 
-En anglais:
+### En anglais:
 - [Résumé de 70 pages du blue book](https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf) (avoir si il fait pas doublon avec le résumé en français au-dessus)
 - [DDD distilled](https://dl.ebooksworld.ir/motoman/AW.Domain-Driven.Design.Distilled.www.EBooksWorld.ir.pdf)
 - https://www.domainlanguage.com/wp-content/uploads/2016/04/GettingStartedWithDDDWhenSurroundedByLegacySystemsV1.pdf
@@ -15,13 +15,15 @@ En anglais:
 - https://verraes.net/2021/09/what-is-domain-driven-design-ddd/
 - https://verraes.net/2021/09/what-is-domain-driven-design-ddd/
 
-Connexe au DDD: 
-- [Ruth Mallon sur l’architecture et strategie](https://www.cutter.com/sites/default/files/architecture/fulltext/reports/2010/05/TheArtofChangeFractalAndEmergent.pdf)
-Quelques vidéos en français :      
+### Quelques vidéos en français :      
 - [Une présentation de Cyrille Martraire de 40 minutes](https://www.youtube.com/watch?v=h3DLKrvp5V8Une) 
 - [Une autre vidéo de 40 minutes plus récente](https://www.youtube.com/watch?v=chOTMfhiNgs)
 
+## Architecture logicielle
+- [Ruth Mallon sur l’architecture et strategie](https://www.cutter.com/sites/default/files/architecture/fulltext/reports/2010/05/TheArtofChangeFractalAndEmergent.pdf) 
+
 ## Ressources sur le clean code
+- [Chaine YouTube welcome - Michael Acheraf](https://youtube.com/@wealcome_company)
 - Les [objets Calisthenics](https://williamdurand.fr/2013/06/03/object-calisthenics/) avec leur ordre préférentielle d'application : 3 - 4 - 6 - 9 - 5 - 2 - 1 - 7 - 8      
 - [Résumé du livre clean code de R.C Martin, aka oncle Bob, le pape du clean code ^^](https://damien.pobel.fr/post/clean-code/)
 - [The essence of "Clean Code"](http://www.inf.fu-berlin.de/inst/ag-se/teaching/K-CCD-2014/Clean-Code-summary.pdf) [PDF] - a different summary
