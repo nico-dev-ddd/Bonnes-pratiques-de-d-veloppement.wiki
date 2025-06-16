@@ -8,7 +8,15 @@ En français :
 En anglais:
 - [Résumé de 70 pages du blue book](https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf) (avoir si il fait pas doublon avec le résumé en français au-dessus)
 - [DDD distilled](https://dl.ebooksworld.ir/motoman/AW.Domain-Driven.Design.Distilled.www.EBooksWorld.ir.pdf)
+- https://www.domainlanguage.com/wp-content/uploads/2016/04/GettingStartedWithDDDWhenSurroundedByLegacySystemsV1.pdf
+- https://github.com/ddd-crew/ddd-starter-modelling-process
+- https://github.com/SAP/curated-resources-for-domain-driven-design/blob/main/README.md
+- https://github.com/SAP/curated-resources-for-domain-driven-design/blob/main/ddd-kata.md
+- https://verraes.net/2021/09/what-is-domain-driven-design-ddd/
+- https://verraes.net/2021/09/what-is-domain-driven-design-ddd/
 
+Connexe au DDD: 
+- [Ruth Mallon sur l’architecture et strategie](https://www.cutter.com/sites/default/files/architecture/fulltext/reports/2010/05/TheArtofChangeFractalAndEmergent.pdf)
 Quelques vidéos en français :      
 - [Une présentation de Cyrille Martraire de 40 minutes](https://www.youtube.com/watch?v=h3DLKrvp5V8Une) 
 - [Une autre vidéo de 40 minutes plus récente](https://www.youtube.com/watch?v=chOTMfhiNgs)
