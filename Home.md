@@ -8,7 +8,7 @@
 ### En anglais:
 - [Résumé de 70 pages du blue book](https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf) (avoir si il fait pas doublon avec le résumé en français au-dessus)
 - [DDD distilled](https://dl.ebooksworld.ir/motoman/AW.Domain-Driven.Design.Distilled.www.EBooksWorld.ir.pdf)
-- https://www.domainlanguage.com/wp-content/uploads/2016/04/GettingStartedWithDDDWhenSurroundedByLegacySystemsV1.pdf
+- [GETTING STARTED WITH DDD WHEN SURROUNDED BY LEGACY SYSTEMS By Eric Evans](https://www.domainlanguage.com/wp-content/uploads/2016/04/GettingStartedWithDDDWhenSurroundedByLegacySystemsV1.pdf)
 - https://github.com/ddd-crew/ddd-starter-modelling-process
 - https://github.com/SAP/curated-resources-for-domain-driven-design/blob/main/README.md
 - https://github.com/SAP/curated-resources-for-domain-driven-design/blob/main/ddd-kata.md
@@ -23,7 +23,7 @@
 - [Ruth Mallon sur l’architecture et strategie](https://www.cutter.com/sites/default/files/architecture/fulltext/reports/2010/05/TheArtofChangeFractalAndEmergent.pdf) 
 
 ## Ressources sur le clean code
-- [Chaine YouTube welcome - Michael Acheraf](https://youtube.com/@wealcome_company)
+- [Chaine YouTube WealCome - Michael Azherad](https://youtube.com/@wealcome_company)
 - Les [objets Calisthenics](https://williamdurand.fr/2013/06/03/object-calisthenics/) avec leur ordre préférentielle d'application : 3 - 4 - 6 - 9 - 5 - 2 - 1 - 7 - 8      
 - [Résumé du livre clean code de R.C Martin, aka oncle Bob, le pape du clean code ^^](https://damien.pobel.fr/post/clean-code/)
 - [The essence of "Clean Code"](http://www.inf.fu-berlin.de/inst/ag-se/teaching/K-CCD-2014/Clean-Code-summary.pdf) [PDF] - a different summary
