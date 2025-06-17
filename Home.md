@@ -14,7 +14,7 @@
 - https://github.com/SAP/curated-resources-for-domain-driven-design/blob/main/README.md
 - https://github.com/SAP/curated-resources-for-domain-driven-design/blob/main/ddd-kata.md
 - https://verraes.net/2021/09/what-is-domain-driven-design-ddd/
-- https://verraes.net/2021/09/what-is-domain-driven-design-ddd/
+
 
 ### Quelques vidéos en français :      
 - [Une présentation de Cyrille Martraire de 40 minutes](https://www.youtube.com/watch?v=h3DLKrvp5V8Une) 
