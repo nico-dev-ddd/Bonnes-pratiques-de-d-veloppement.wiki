@@ -4,7 +4,7 @@
 ### En français :
 - [Livre blanc du DDD](https://landing.soat.fr/hubfs/Ressources%20Site%20Internet/Livres%20Blancs/SOAT_LB-DDD-APR2021-WEB.pdf) : [résumé](/apprentice-nico-dev/DDD-documentation/wiki/Résumé-du-livre-blanc-du-DDD)    
 - [Un résumé de Domain Driven Design d’Eric Evans](http://seedstack.org/pdf/DDDViteFait.pdf)  
-- https://www.ideine.fr/2024/10/23/atelier-event-storming/  
+- [Atelier event storming](https://www.ideine.fr/2024/10/23/atelier-event-storming/)  
 
 ### En anglais:
 - [Résumé de 70 pages du blue book](https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf) (avoir si il fait pas doublon avec le résumé en français au-dessus)
@@ -14,14 +14,22 @@
 - https://github.com/SAP/curated-resources-for-domain-driven-design/blob/main/README.md
 - https://github.com/SAP/curated-resources-for-domain-driven-design/blob/main/ddd-kata.md
 - https://verraes.net/2021/09/what-is-domain-driven-design-ddd/
-
+- [Article de Matthias Verraes sur ce qu'est le DDD](https://verraes.net/2021/09/what-is-domain-driven-design-ddd/)
 
 ### Quelques vidéos en français :      
 - [Une présentation de Cyrille Martraire de 40 minutes](https://www.youtube.com/watch?v=h3DLKrvp5V8Une) 
 - [Une autre vidéo de 40 minutes plus récente](https://www.youtube.com/watch?v=chOTMfhiNgs)
 
+### Sites consacrés au DDD
+- [Virtual DDD](https://virtualddd.com)
+- [DDD Crew](https://github.com/ddd-crew) et notamment [welcome to DDD](https://github.com/ddd-crew/welcome-to-ddd) 
+
+
 ## Architecture logicielle
-- [Ruth Mallon sur l’architecture et strategie](https://www.cutter.com/sites/default/files/architecture/fulltext/reports/2010/05/TheArtofChangeFractalAndEmergent.pdf) 
+- [Ruth Malan sur l’architecture et strategie](https://www.cutter.com/sites/default/files/architecture/fulltext/reports/2010/05/TheArtofChangeFractalAndEmergent.pdf) 
+
+## Architecture Sociotechnique
+Xin Yao
 
 ## Ressources sur le clean code
 - [Chaine YouTube WealCome - Michael Azherad](https://youtube.com/@wealcome_company)
