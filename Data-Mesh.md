@@ -16,7 +16,7 @@
 - [Data Mesh Architecture](https://www.datamesh-architecture.com/)
 - 
 
-## Idées clés du Data Mesh selon Claude :  
+## Idées clés du Data Mesh selon ChatGPT:  
 
 Le data mesh est une approche moderne de l’architecture des données et de la conception organisationnelle, visant à résoudre les défis liés à la montée en échelle des données et de l’analytique dans les grandes organisations complexes. Au lieu de centraliser les données dans un unique data lake ou entrepôt géré par une équipe spécialisée, le data mesh préconise une approche décentralisée et orientée domaine.
 
