@@ -3,11 +3,18 @@
 - [Data Mesh / Data Meshing : Explication et définition du concept - Data Bird](https://www.data-bird.co/blog/quest-ce-que-le-data-mesh)
 - [Data Mesh - Zeena](https://zeenea.com/fr/data-mesh/)
 - [Le Data Mesh, effet de mode ou véritable outil de transformation de votre business model ? One Point ](https://www.groupeonepoint.com/fr/publications/les-concepts-cles-du-data-mesh/)
+- [Podcast en français de Jean-George Perrin](https://www.decideo.fr/Podcast-Discussion-avec-Jean-Georges-Perrin-le-Pape-du-Data-Mesh-et-des-Data-Contracts_a13997.html)
+- [Qu'est-ce qu'un Data Mesh ? (AWS)](https://aws.amazon.com/fr/what-is/data-mesh/)
 
-## Ressources autres
-- [La page dédiée au Data Mesh du site internet de Jean-George Perrin](https://jgp.ai/data-mesh/)
+## Ressources autres : 
+- [Article fondateur de Zhamak Dehghani](https://martinfowler.com/articles/data-mesh-principles.html)
+- [Introduction to Data Mesh - Zhamak Dehghani](https://www.youtube.com/watch?v=_bmYXWCxF_Q)
 - [Data Mesh Learning](https://datameshlearning.com/)
-
+- [La page dédiée au Data Mesh du site internet de Jean-George Perrin](https://jgp.ai/data-mesh/)
+- [The next generation of Data Platforms is the Data Mesh - JGP](https://medium.com/paypal-tech/the-next-generation-of-data-platforms-is-the-data-mesh-b7df4b825522)
+- [Projet Bitol](https://bitol.io/)
+- [Data Mesh Architecture](https://www.datamesh-architecture.com/)
+- 
 
 ## Idées clés du Data Mesh selon Claude :  
 Le **Data Mesh** est un paradigme qui vise à transformer la manière dont les données sont gérées, partagées et exploitées dans les organisations. Il s'éloigne des approches centralisées classiques pour embrasser une structure décentralisée, plus alignée sur les principes d'architecture moderne. Voici les idées clés du Data Mesh :
