@@ -5,6 +5,7 @@
 - [Le Data Mesh, effet de mode ou véritable outil de transformation de votre business model ? One Point ](https://www.groupeonepoint.com/fr/publications/les-concepts-cles-du-data-mesh/)
 - [Podcast en français de Jean-George Perrin](https://www.decideo.fr/Podcast-Discussion-avec-Jean-Georges-Perrin-le-Pape-du-Data-Mesh-et-des-Data-Contracts_a13997.html)
 - [Qu'est-ce qu'un Data Mesh ? (AWS)](https://aws.amazon.com/fr/what-is/data-mesh/)
+- [Mots clefs du Data Mesh](https://www.decideo.fr/Podcast-Les-mots-clefs-du-Data-Mesh_a13718.html)
 
 ## Ressources autres : 
 - [Article fondateur de Zhamak Dehghani](https://martinfowler.com/articles/data-mesh-principles.html)
